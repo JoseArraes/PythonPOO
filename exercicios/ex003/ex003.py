@@ -13,7 +13,7 @@ Cria uma conta bancária e permite fazer saques e depósitos
 
     def depositar(self, valor):
         self.saldo += valor
-        print(f"Deposito de R${valor:.2f} autorizado na conta {self.id}")
+        print(f"Deposito de R${valor:,.2f} autorizado na conta {self.id}")
 
     def sacar(self, valor):
         if valor > self.saldo:
